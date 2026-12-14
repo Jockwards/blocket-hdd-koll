@@ -145,6 +145,34 @@
       "avg_price_hdd": 335.8,
       "avg_price_ssd": 1034.92,
       "total_listings": 86
+    },
+    {
+      "date": "2026-05-18T21:37:16.509213",
+      "avg_price_per_tb": 761.45,
+      "avg_price_hdd": 375.81,
+      "avg_price_ssd": 1226.32,
+      "total_listings": 161
+    },
+    {
+      "date": "2026-05-18T21:48:01.249013",
+      "avg_price_per_tb": 761.45,
+      "avg_price_hdd": 375.81,
+      "avg_price_ssd": 1226.32,
+      "total_listings": 161
+    },
+    {
+      "date": "2026-05-23T23:22:50.015553",
+      "avg_price_per_tb": 771.29,
+      "avg_price_hdd": 375.81,
+      "avg_price_ssd": 1241.87,
+      "total_listings": 173
+    },
+    {
+      "date": "2026-12-14T11:09:22.830031",
+      "avg_price_per_tb": 723.64,
+      "avg_price_hdd": 392.48,
+      "avg_price_ssd": 1290.29,
+      "total_listings": 244
     }
   ]
 }
