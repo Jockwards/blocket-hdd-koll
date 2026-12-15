@@ -173,6 +173,13 @@
       "avg_price_hdd": 392.48,
       "avg_price_ssd": 1290.29,
       "total_listings": 244
+    },
+    {
+      "date": "2026-12-15T07:01:05.839235",
+      "avg_price_per_tb": 775.28,
+      "avg_price_hdd": 407.8,
+      "avg_price_ssd": 1461.61,
+      "total_listings": 195
     }
   ]
 }
