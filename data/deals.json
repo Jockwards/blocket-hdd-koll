@@ -152,5 +152,19 @@
     "location": "Älta",
     "date": "2026-12-14T07:16:09",
     "confidence": "high"
+  },
+  {
+    "id": "29073163",
+    "title": "3 Tb HDD med SAS-gränssnitt",
+    "price_sek": 150,
+    "capacity_tb": 3.0,
+    "price_per_tb": 50.0,
+    "is_ssd": false,
+    "is_external": false,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29073163",
+    "location": "Kristianstad",
+    "date": "2026-12-18T14:10:31",
+    "confidence": "high"
   }
 ]
