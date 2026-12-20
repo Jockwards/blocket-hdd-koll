@@ -3220,20 +3220,6 @@
     "confidence": "high"
   },
   {
-    "id": "29083648",
-    "title": "(kvitto garanti) WD Black SN7100 NVMe SSD 1TB",
-    "price_sek": 1499,
-    "capacity_tb": 1.0,
-    "price_per_tb": 1499.0,
-    "is_ssd": true,
-    "is_external": false,
-    "drive_type": "SSD",
-    "url": "https://www.blocket.se/recommerce/forsale/item/29083648",
-    "location": "Södertälje",
-    "date": "2026-12-19T01:15:15",
-    "confidence": "high"
-  },
-  {
     "id": "29071284",
     "title": "WD Blue 1TB 2.5\" SATA HDD – Testad och fungerar bra",
     "price_sek": 400,
@@ -3301,6 +3287,76 @@
     "url": "https://www.blocket.se/recommerce/forsale/item/29073163",
     "location": "Kristianstad",
     "date": "2026-12-18T14:10:31",
+    "confidence": "high"
+  },
+  {
+    "id": "29104420",
+    "title": "Seagate BarraCuda Compute 1 TB SATA-hårddisk 3,5 tum",
+    "price_sek": 400,
+    "capacity_tb": 1.0,
+    "price_per_tb": 400.0,
+    "is_ssd": false,
+    "is_external": false,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29104420",
+    "location": "Skärholmen",
+    "date": "2026-12-20T01:24:25",
+    "confidence": "high"
+  },
+  {
+    "id": "29089085",
+    "title": "8 tb Seagate Backup Plus Hub extern hårddisk",
+    "price_sek": 2300,
+    "capacity_tb": 8,
+    "price_per_tb": 287.5,
+    "is_ssd": false,
+    "is_external": true,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29089085",
+    "location": "Borås",
+    "date": "2026-12-19T12:04:52",
+    "confidence": "high"
+  },
+  {
+    "id": "29093142",
+    "title": "Paket: 13 st SATA-hårddiskar & SSD (ca 18,6 TB inkl. Samsung 850 PRO)",
+    "price_sek": 1000,
+    "capacity_tb": 18.6,
+    "price_per_tb": 53.76,
+    "is_ssd": true,
+    "is_external": false,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29093142",
+    "location": "Malmö",
+    "date": "2026-12-19T14:12:13",
+    "confidence": "high"
+  },
+  {
+    "id": "26306204",
+    "title": "Helt ny, superliten Transcend ESD270C Portable SSD 1TB, nypris 3000:-",
+    "price_sek": 1400,
+    "capacity_tb": 1.0,
+    "price_per_tb": 1400.0,
+    "is_ssd": true,
+    "is_external": true,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/26306204",
+    "location": "Bunkeflostrand",
+    "date": "2026-12-19T19:45:10",
+    "confidence": "high"
+  },
+  {
+    "id": "29086643",
+    "title": "Samsung T7 Shield 4TB extern SSD – 0 % slitage",
+    "price_sek": 5499,
+    "capacity_tb": 4.0,
+    "price_per_tb": 1374.75,
+    "is_ssd": true,
+    "is_external": true,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29086643",
+    "location": "Degerhamn",
+    "date": "2026-12-19T12:18:21",
     "confidence": "high"
   }
 ]

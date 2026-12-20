@@ -1,11 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-01-02T22:36:58.502076",
-      "avg_price_per_tb": 546.25,
-      "total_listings": 11
-    },
-    {
       "date": "2026-01-02T22:53:28.780867",
       "avg_price_per_tb": 521.25,
       "total_listings": 7
@@ -193,6 +188,13 @@
       "avg_price_hdd": 403.75,
       "avg_price_ssd": 1496.87,
       "total_listings": 236
+    },
+    {
+      "date": "2026-12-20T07:01:29.362056",
+      "avg_price_per_tb": 845.4,
+      "avg_price_hdd": 402.91,
+      "avg_price_ssd": 1480.08,
+      "total_listings": 241
     }
   ]
 }
