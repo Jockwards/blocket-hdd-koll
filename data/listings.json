@@ -1890,20 +1890,6 @@
     "confidence": "high"
   },
   {
-    "id": "27836078",
-    "title": "NewerTech Guardian MAXimus – Extern RAID-hårddisk med 2 TB",
-    "price_sek": 800,
-    "capacity_tb": 2.0,
-    "price_per_tb": 400.0,
-    "is_ssd": false,
-    "is_external": true,
-    "drive_type": "HDD",
-    "url": "https://www.blocket.se/recommerce/forsale/item/27836078",
-    "location": "Segeltorp",
-    "date": "2026-11-28T20:00:28",
-    "confidence": "high"
-  },
-  {
     "id": "28593240",
     "title": "Seagate 2TB hårddisk 3,5\" SATA 7200 rpm",
     "price_sek": 500,
@@ -3357,6 +3343,62 @@
     "url": "https://www.blocket.se/recommerce/forsale/item/29086643",
     "location": "Degerhamn",
     "date": "2026-12-19T12:18:21",
+    "confidence": "high"
+  },
+  {
+    "id": "29114557",
+    "title": "Toshiba Stor.E Basics extern hårddisk 1 TB USB 3.0 svart",
+    "price_sek": 800,
+    "capacity_tb": 1.0,
+    "price_per_tb": 800.0,
+    "is_ssd": false,
+    "is_external": true,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29114557",
+    "location": "Skarpnäck",
+    "date": "2026-12-20T14:20:38",
+    "confidence": "high"
+  },
+  {
+    "id": "29125740",
+    "title": "Kingston NV3 2TB PCIe 4.0 NVMe M.2 SSD – Helt oanvänd (0 timmar)",
+    "price_sek": 2499,
+    "capacity_tb": 2.0,
+    "price_per_tb": 1249.5,
+    "is_ssd": true,
+    "is_external": false,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29125740",
+    "location": "Ekeby",
+    "date": "2026-12-20T22:57:59",
+    "confidence": "high"
+  },
+  {
+    "id": "29121257",
+    "title": "Netac Portable SSD 2 TB - Netac ZX20 2TB extern SSD- helt oöppnad, 2 000 MB/s",
+    "price_sek": 1990,
+    "capacity_tb": 2.0,
+    "price_per_tb": 995.0,
+    "is_ssd": true,
+    "is_external": true,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29121257",
+    "location": "Stockholm",
+    "date": "2026-12-20T18:45:16",
+    "confidence": "high"
+  },
+  {
+    "id": "29109462",
+    "title": "LaCie Rugged USB-C 2TB",
+    "price_sek": 1500,
+    "capacity_tb": 2.0,
+    "price_per_tb": 750.0,
+    "is_ssd": false,
+    "is_external": true,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29109462",
+    "location": "Stenungsund",
+    "date": "2026-12-20T11:50:57",
     "confidence": "high"
   }
 ]
