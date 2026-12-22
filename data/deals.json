@@ -180,5 +180,19 @@
     "location": "Malmö",
     "date": "2026-12-19T14:12:13",
     "confidence": "high"
+  },
+  {
+    "id": "29128250",
+    "title": "Western Digital WD Caviar Green 1TB SATA-hårddisk 3,5 tum",
+    "price_sek": 100,
+    "capacity_tb": 1.0,
+    "price_per_tb": 100.0,
+    "is_ssd": false,
+    "is_external": false,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29128250",
+    "location": "Vendelsö",
+    "date": "2026-12-21T09:33:43",
+    "confidence": "high"
   }
 ]
