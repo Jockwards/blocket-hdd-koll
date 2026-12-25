@@ -3528,20 +3528,6 @@
     "confidence": "high"
   },
   {
-    "id": "29104309",
-    "title": "Seagate BarraCuda 1TB –” SATA-hårddisk (20st)",
-    "price_sek": 3800,
-    "capacity_tb": 1.0,
-    "price_per_tb": 3800.0,
-    "is_ssd": false,
-    "is_external": false,
-    "drive_type": "HDD",
-    "url": "https://www.blocket.se/recommerce/forsale/item/29104309",
-    "location": "Tullinge",
-    "date": "2026-12-20T01:01:27",
-    "confidence": "high"
-  },
-  {
     "id": "28909695",
     "title": "Samsung Portable SSD T7 Touch 1TB + Skyddsfodral & USB-C-kabel",
     "price_sek": 1600,
@@ -3679,6 +3665,62 @@
     "url": "https://www.blocket.se/recommerce/forsale/item/29170875",
     "location": "Ekeby",
     "date": "2026-12-23T18:53:02",
+    "confidence": "high"
+  },
+  {
+    "id": "29174915",
+    "title": "Western Digital WD Caviar Green 2 TB SATA-hårddisk 3,5 tum",
+    "price_sek": 400,
+    "capacity_tb": 2.0,
+    "price_per_tb": 200.0,
+    "is_ssd": false,
+    "is_external": false,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29174915",
+    "location": "Uddevalla",
+    "date": "2026-12-24T11:00:30",
+    "confidence": "high"
+  },
+  {
+    "id": "29177422",
+    "title": "2 st Toshiba 500 GB 2,5\" SATA hårddiskar (Totalt 1 TB) – MQ01ABD050",
+    "price_sek": 250,
+    "capacity_tb": 1.0,
+    "price_per_tb": 250.0,
+    "is_ssd": false,
+    "is_external": false,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29177422",
+    "location": "Borås",
+    "date": "2026-12-24T16:33:32",
+    "confidence": "high"
+  },
+  {
+    "id": "29179141",
+    "title": "kingston nv3 2tb m.2 nvme pcie 4.0 ssd",
+    "price_sek": 2799,
+    "capacity_tb": 2.0,
+    "price_per_tb": 1399.5,
+    "is_ssd": true,
+    "is_external": false,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29179141",
+    "location": "Ekeby",
+    "date": "2026-12-24T21:36:44",
+    "confidence": "high"
+  },
+  {
+    "id": "29175430",
+    "title": "Kingston NV3 M.2 NVMe SSD 2 TB PCIe 4.0",
+    "price_sek": 2350,
+    "capacity_tb": 2.0,
+    "price_per_tb": 1175.0,
+    "is_ssd": true,
+    "is_external": false,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29175430",
+    "location": "Bro",
+    "date": "2026-12-24T11:58:45",
     "confidence": "high"
   }
 ]
