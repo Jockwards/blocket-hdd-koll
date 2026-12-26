@@ -3542,20 +3542,6 @@
     "confidence": "high"
   },
   {
-    "id": "29159117",
-    "title": "samsung 970 evo plus 1tb m.2 nvme ssd",
-    "price_sek": 1399,
-    "capacity_tb": 1.0,
-    "price_per_tb": 1399.0,
-    "is_ssd": true,
-    "is_external": false,
-    "drive_type": "SSD",
-    "url": "https://www.blocket.se/recommerce/forsale/item/29159117",
-    "location": "Ekeby",
-    "date": "2026-12-22T21:53:23",
-    "confidence": "high"
-  },
-  {
     "id": "29156747",
     "title": "Samsung 990 PRO 2TB NVMe M.2 SSD",
     "price_sek": 3500,
@@ -3721,6 +3707,62 @@
     "url": "https://www.blocket.se/recommerce/forsale/item/29175430",
     "location": "Bro",
     "date": "2026-12-24T11:58:45",
+    "confidence": "high"
+  },
+  {
+    "id": "29192193",
+    "title": "LaCie Mobile Drive extern hårddisk 2 TB silver USB-C",
+    "price_sek": 690,
+    "capacity_tb": 2.0,
+    "price_per_tb": 345.0,
+    "is_ssd": false,
+    "is_external": true,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29192193",
+    "location": "Solna",
+    "date": "2026-12-25T22:17:16",
+    "confidence": "high"
+  },
+  {
+    "id": "29192095",
+    "title": "G-Technology G-DRIVE USB extern hårddisk 4 TB USB 3.0",
+    "price_sek": 1650,
+    "capacity_tb": 4.0,
+    "price_per_tb": 412.5,
+    "is_ssd": false,
+    "is_external": true,
+    "drive_type": "HDD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29192095",
+    "location": "Solna",
+    "date": "2026-12-25T22:05:55",
+    "confidence": "high"
+  },
+  {
+    "id": "29193091",
+    "title": "samsung 970 evo plus 1tb m.2 nvme ssd",
+    "price_sek": 1399,
+    "capacity_tb": 1.0,
+    "price_per_tb": 1399.0,
+    "is_ssd": true,
+    "is_external": false,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29193091",
+    "location": "Ekeby",
+    "date": "2026-12-26T00:13:10",
+    "confidence": "high"
+  },
+  {
+    "id": "29193084",
+    "title": "pny xlr8 cs3140 2tb nvme gen4 ssd helt ny",
+    "price_sek": 2799,
+    "capacity_tb": 2.0,
+    "price_per_tb": 1399.5,
+    "is_ssd": true,
+    "is_external": false,
+    "drive_type": "SSD",
+    "url": "https://www.blocket.se/recommerce/forsale/item/29193084",
+    "location": "Ekeby",
+    "date": "2026-12-26T00:12:25",
     "confidence": "high"
   }
 ]
